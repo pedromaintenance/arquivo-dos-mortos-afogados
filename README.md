@@ -36,3 +36,7 @@ O jogo não faz requisições a APIs externas; imagens, regras e roteiro estão 
 - `Ambientação - A Carcaça - Visão Geral.txt` e `Apêndice I - Trelohim, Uln-Shayr, Yokai, Kuo-Toa.txt` — política, história e linguagem dos yokai.
 
 As estatísticas foram **adaptadas para jogo digital**, não são implementação literal das regras de D&D 5E; desafios narrativos e personagens adicionais são elaboração original para videogame. Evite publicar textos ou ilustrações de terceiros para os quais não tenha direito de distribuição.
+
+## Recursos adicionais de desenvolvimento — avaliação transversal (03/12/2026)
+
+Consultar o [catálogo de bibliotecas, ferramentas e assets](additional-dev-resources.md) no planejamento de novos ciclos. Considerar as prioridades específicas deste projeto e registrar a decisão de adoção, adiamento ou rejeição com justificativa. Prototipar isoladamente, validar licença, compatibilidade, desempenho, acessibilidade, PWA offline e regressões antes de integração. Este registro não altera a ordem dos marcos vigentes, não autoriza migração de engine e não representa dependências instaladas.
